@@ -1,0 +1,344 @@
+[20-Nov-2025 01:20:15 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function generate_csrf_token() in C:\xampp7.4\htdocs\mukti-child\index.php:27
+Stack trace:
+#0 {main}
+  thrown in C:\xampp7.4\htdocs\mukti-child\index.php on line 27
+[20-Nov-2025 01:23:22 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function generate_csrf_token() in C:\xampp7.4\htdocs\mukti-child\index.php:28
+Stack trace:
+#0 {main}
+  thrown in C:\xampp7.4\htdocs\mukti-child\index.php on line 28
+[20-Nov-2025 01:23:26 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function generate_csrf_token() in C:\xampp7.4\htdocs\mukti-child\index.php:28
+Stack trace:
+#0 {main}
+  thrown in C:\xampp7.4\htdocs\mukti-child\index.php on line 28
+[20-Nov-2025 01:23:28 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function generate_csrf_token() in C:\xampp7.4\htdocs\mukti-child\index.php:28
+Stack trace:
+#0 {main}
+  thrown in C:\xampp7.4\htdocs\mukti-child\index.php on line 28
+[20-Nov-2025 01:23:30 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function generate_csrf_token() in C:\xampp7.4\htdocs\mukti-child\index.php:28
+Stack trace:
+#0 {main}
+  thrown in C:\xampp7.4\htdocs\mukti-child\index.php on line 28
+[27-Nov-2025 02:08:06 Asia/Kolkata] Mailer Error: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo failed: No such host is known. 
+[27-Nov-2025 02:08:13 Asia/Kolkata] Mailer Error: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo failed: No such host is known. 
+[29-Nov-2025 02:36:35 Asia/Kolkata] PHP Warning:  include(../includes/header.php): failed to open stream: No such file or directory in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 11
+[29-Nov-2025 02:36:35 Asia/Kolkata] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='C:\xampp7.4\php\PEAR') in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 11
+[29-Nov-2025 02:48:44 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 02:48:44 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 02:51:14 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 02:51:14 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 02:51:19 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 02:51:19 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 02:52:36 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 02:52:36 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 02:52:40 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 02:52:40 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:25:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:25:28 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:27:04 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:27:04 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:27:07 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:29:47 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:29:47 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:31:15 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:31:15 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:31:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:31:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:31:18 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:31:18 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:31:58 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:31:58 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:09 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:09 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:10 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:10 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:12 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:12 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:32:12 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:32:12 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:34:48 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:34:48 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:34:48 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:34:48 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:34:48 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:34:48 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:37 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:37 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:38 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:38 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:39 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:40 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:40 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:40 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:40 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:40 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:40 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:41 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:41 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:41 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:41 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:41 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:41 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:42 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:42 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:42 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:42 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:42 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:42 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:43 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:44 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:44 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:44 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:44 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:35:45 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:16 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:16 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:18 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:18 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:18 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:18 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:18 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:18 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:20 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:36:21 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:42:58 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:42:58 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:42:58 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:42:58 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:43:03 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:43:03 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:43:03 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:43:03 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:43:39 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:43:39 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:43:39 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:43:39 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:43:39 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:43:39 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:43:47 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:43:47 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:43:47 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:43:47 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:43:47 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:43:47 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:43:48 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:44:04 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 24
+[29-Nov-2025 03:44:04 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 28
+[29-Nov-2025 03:44:04 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 30
+[29-Nov-2025 03:44:04 Asia/Kolkata] PHP Warning:  Use of undefined constant ASSETS_URL - assumed 'ASSETS_URL' (this will throw an Error in a future version of PHP) in C:\xampp7.4\htdocs\mukti-child\includes\header.php on line 41
+[29-Nov-2025 03:55:32 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:55:32 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 03:59:13 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 03:59:13 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:01:06 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:01:06 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:01:16 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:01:16 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:01:16 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:01:16 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:01:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:01:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:01:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:01:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:06:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:06:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:06:26 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:06:26 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:06:31 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:06:31 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:06:32 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:06:32 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:06:35 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:06:35 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:17:04 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:17:04 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:17:10 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:17:10 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:17:10 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:17:10 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:17:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:17:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:17:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:17:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:17:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:17:11 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:17:12 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:17:12 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:24:59 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:24:59 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:25:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:25:00 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:25:01 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:25:01 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:25:02 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:25:02 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:29:31 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:29:31 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:29:31 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 34
+[29-Nov-2025 04:29:31 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 36
+[29-Nov-2025 04:29:31 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 53
+[29-Nov-2025 04:29:31 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 70
+[29-Nov-2025 04:29:36 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:29:36 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:29:36 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 34
+[29-Nov-2025 04:29:36 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 36
+[29-Nov-2025 04:29:36 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 53
+[29-Nov-2025 04:29:36 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 70
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 34
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 36
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 53
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 70
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 34
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 36
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 53
+[29-Nov-2025 04:29:37 Asia/Kolkata] PHP Notice:  Undefined variable: base_pat in C:\xampp7.4\htdocs\mukti-child\includes\layout.php on line 70
+[29-Nov-2025 04:30:20 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:30:20 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:30:25 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:30:25 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:30:25 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:30:25 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:30:25 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:30:25 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:30:26 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:30:26 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:30:26 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:30:26 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:30:26 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:30:26 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:12 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:12 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:17 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:17 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:18 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:18 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:18 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:18 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:23 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:24 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:25 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:25 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:36:25 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:36:25 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:40:58 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:40:58 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:41:07 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:41:07 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:43:38 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:43:38 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:44:45 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:44:45 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:44:54 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:44:54 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:44:54 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:44:54 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:45:12 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:45:12 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:45:12 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:45:12 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:45:12 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:45:12 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:45:13 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:45:13 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:45:18 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:45:18 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:45:44 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:45:44 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 04:45:56 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 04:45:56 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[29-Nov-2025 16:37:08 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 41
+[29-Nov-2025 16:37:08 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 68
+[29-Nov-2025 16:41:55 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 41
+[29-Nov-2025 16:41:55 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 68
+[29-Nov-2025 16:42:50 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 40
+[29-Nov-2025 16:42:50 Asia/Kolkata] PHP Notice:  Undefined variable: csrf_token in C:\xampp7.4\htdocs\mukti-child\pages\users\list.php on line 67
+[30-Nov-2025 01:42:11 Asia/Kolkata] PHP Notice:  Undefined variable: base_path in C:\xampp7.4\htdocs\mukti-child\includes\session_check.php on line 12
+[30-Nov-2025 01:46:06 Asia/Kolkata] PHP Notice:  Undefined variable: base_path in C:\xampp7.4\htdocs\mukti-child\includes\session_check.php on line 12
